@@ -1,5 +1,9 @@
 # Mac App Store preparation
 
+## Proposed store refresh
+
+[Copy drafts](metadata/localizations-draft.json) and [screenshot overview](screenshots/overview.jpg) cover English (US), Simplified Chinese, Japanese and Spanish (Spain), in that order. Each row shows live captions, audio settings and offline mode. The window captures retain the actual English UI and English-to-Chinese preview. These localizations describe the storefront only. The submitted listing record remains in `metadata/listing.json`. No store settings are changed by rendering the artwork.
+
 ## Current release — 0.10.2 (16), A3 icon
 
 **Apple confirmed 1 Item Submitted; 0.10.2 (16) is Waiting for Review.** The owner requested the A3 update and App Store release. The previous 0.10.1 submission was cancelled, its draft updated, and build 16 selected. Apple processed the new build and the existing system-encryption declaration was saved. Release is now **automatic after approval**, with all 175 countries or regions saved as **Available on App Release**. The existing free price schedule is retained. No App Review approval or live App Store release is claimed. See `apple-upload-0.10.2.json` and `apple-review-submission-0.10.2.json`.

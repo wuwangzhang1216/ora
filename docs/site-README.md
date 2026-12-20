@@ -10,7 +10,9 @@ that can serve static files.
 - `index.html` — hero → features (6 pillars) → multilingual → how it works → say-it banner → CTA → footer.
 - Assets it references (all already in this repo):
   - `screenshots/app-icon.png` — favicon + nav logo
-  - `posters/hero-dark.jpg` — hero image
+  - `posters/hero-dark.jpg` — social preview
+  - `posters/caption.jpg` — bilingual preview
+  - `wallpapers/dawn.jpg` and `wallpapers/midnight.jpg` — desktop downloads
   - `posters/languages.jpg` — multilingual section
   - `posters/say-it.jpg` — full-bleed tagline banner
 

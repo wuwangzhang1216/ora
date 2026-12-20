@@ -1,0 +1,30 @@
+{
+  "en-US": {
+    "name": "Ora — Live Translation",
+    "subtitle": "Bilingual captions for Mac",
+    "promotionalText": "Follow a call in two languages or watch a lecture with just the translation. Download the models once to use local captions offline.",
+    "keywords": "subtitle,transcribe,meeting,offline,speech,interpreter,video,transcript,audio,lecture,translate",
+    "description": "When a meeting switches languages, keep the original words and their translation in view. Ora puts live captions in a floating window on your Mac, so you can follow the conversation without leaving the call.\n\nChoose what to hear\nUse system audio for a video, your microphone for a conversation in the room, or both for a call. Start and stop from the menu bar or with a keyboard shortcut.\n\nMake space for the speaker\nRead both languages together, enlarge the translation or switch to compact view to keep the slides in sight.\n\nTake captions offline\nSpeech recognition and translation run on your Mac by default. Once the models are downloaded, local mode works offline without an account. Ora does not save audio recordings.\n\nKeep the words you need\nReview the transcript while Ora is open. To keep it after you quit, save it to a location you choose. Check names, numbers and other important details against the original speech.\n\nRequirements\nApple silicon and macOS 15 or later. The initial model download requires internet access and several gigabytes of free space. Larger models need more memory and storage. Optional Apple streaming recognition requires macOS 26 or later and English input.\n\nOptional services\nYou can connect Rapid-MLX or use your own RealRouter API key. Depending on your settings, audio or recognized text is sent to the configured service. Ora asks before each external session. Provider terms and usage limits apply."
+  },
+  "zh-Hans": {
+    "name": "Ora — 实时语音翻译",
+    "subtitle": "在 Mac 上看双语字幕",
+    "promotionalText": "开会时对照原文和译文，看视频时只看译文。提前下载好模型，没网时也能在 Mac 上翻译。",
+    "keywords": "会议,转写,离线,同声传译,视频,听力,课堂,语音识别,麦克风,英文,日语",
+    "description": "会上没听清交付日期？看一眼原文，再对照译文。Ora 把双语字幕悬浮在 Mac 屏幕上，读字幕时也能看着对方和演示文稿。\n\n选择声音来源\n看视频时选系统音频，面对面交谈时用麦克风。远程开会可以同时开启两路声音。用菜单栏或快捷键就能开始和停止。\n\n让字幕贴合你的屏幕\n原文和译文可以分别调整字号。想多留点空间给画面，就切到紧凑模式，只看译文。\n\n没网也能用\n默认在 Mac 上识别和翻译语音。模型下载完成后，本机模式可以离线使用，无需注册。Ora 不保存原始录音。\n\n把需要的内容留下来\n退出 Ora 前，可以回看本次会话的原文和译文。想留存的文字，请在退出前保存到自己选择的位置。姓名、数字等重要信息请对照原声核实。\n\n运行要求\n需要配备 Apple 芯片的 Mac 和 macOS 15 或更高版本。首次下载模型需要联网，并预留数 GB 存储空间。更大的模型需要更多内存和存储空间。可选的 Apple 流式识别需要 macOS 26 或更高版本，目前仅支持英语输入。\n\n可选服务\n可连接自行运行的 Rapid-MLX，或配置自己的 RealRouter API 密钥。根据设置，音频或识别出的文字会发送到指定服务。每次使用外部服务前，Ora 都会征求同意。服务商的条款和用量限制适用。"
+  },
+  "ja": {
+    "name": "Ora — リアルタイム翻訳",
+    "subtitle": "会議や動画に2言語の字幕を",
+    "promotionalText": "会議では原文と訳文を並べて、動画では訳文だけを表示。モデルをダウンロードしておけば、オフラインでも Mac で翻訳できます。",
+    "keywords": "文字起こし,音声,通訳,オフライン,英語,講義,聞き取り,マイク,日英",
+    "description": "会議で聞き逃した日付を、原文と訳文の両方で確認できます。Ora は Mac の画面に字幕を重ねて表示するので、資料を見ながら話についていけます。\n\n音声の入力を選ぶ\n動画にはシステムオーディオ、対面の会話にはマイクを使います。オンライン会議では両方を同時に選べます。開始と停止はメニューバーやキーボードショートカットから。\n\n読みやすいサイズに\n原文と訳文の文字サイズを別々に調整できます。画面を広く使いたいときは、コンパクト表示で訳文だけを表示できます。\n\nオフラインでも翻訳\n標準設定では音声認識も翻訳も Mac 上で行います。モデルのダウンロード後は、アカウントなしでオフラインでも使えます。音声の録音ファイルは保存しません。\n\n必要な内容を残す\nOra を終了する前に原文と訳文を確認し、必要に応じて好きな場所に保存してください。人名や数字などの重要な情報は元の音声でご確認ください。\n\n動作環境\nApple シリコン搭載の Mac と macOS 15 以降が必要です。初回はインターネット接続と数 GB の空き容量が必要です。大きなモデルほど多くのメモリと空き容量を使います。オプションの Apple のストリーミング音声認識は macOS 26 以降で英語入力に対応します。\n\n外部サービス\n自分で用意した Rapid-MLX サーバーや RealRouter の API キーも使えます。設定に応じて音声または認識したテキストを送信するため、外部サービスを使うセッションごとに確認が表示されます。各サービスの利用規約と利用制限が適用されます。"
+  },
+  "es-ES": {
+    "name": "Ora — Traducción en directo",
+    "subtitle": "Subtítulos bilingües para Mac",
+    "promotionalText": "Lee el original y la traducción durante una reunión o deja solo la traducción al ver un vídeo. Descarga los modelos para traducir sin conexión.",
+    "keywords": "traductor,transcribir,reuniones,voz,vídeo,clases,idiomas,transcripción,audio,conversación",
+    "description": "¿Qué fecha han dicho en la reunión? Consulta la frase original y su traducción en una ventana flotante sin perder de vista la presentación.\n\nElige el audio\nUsa el sonido del Mac para un vídeo, el micrófono para una conversación en persona o ambos en una llamada. Inicia y detén los subtítulos desde la barra de menús o con un atajo de teclado.\n\nAjusta los subtítulos\nCambia por separado el tamaño del original y de la traducción. Si necesitas más espacio, usa la vista compacta para leer solo la traducción.\n\nTraduce sin conexión\nPor defecto, el Mac reconoce y traduce la voz. Tras descargar los modelos, puedes usar el modo local sin conexión y sin crear una cuenta. Ora no guarda grabaciones de audio.\n\nGuarda lo que te interesa\nRevisa el texto y la traducción antes de cerrar Ora. Si quieres conservarlos, elige dónde guardarlos. Contrasta los nombres, las cifras y otros datos importantes con el audio original.\n\nRequisitos\nMac con chip de Apple y macOS 15 o posterior. La descarga inicial requiere conexión a internet y varios GB de espacio libre. Los modelos más grandes necesitan más memoria y almacenamiento. El reconocimiento de voz en streaming de Apple es opcional y requiere macOS 26 o posterior y audio en inglés.\n\nServicios opcionales\nPuedes conectar tu propio servidor Rapid-MLX o usar tu clave de API de RealRouter. Según la configuración, se envía el audio o el texto reconocido al servicio elegido. Ora pide permiso antes de cada sesión externa. Se aplican las condiciones y los límites de uso de cada proveedor."
+  }
+}

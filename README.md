@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="docs/posters/github-banner.jpg" width="880" alt="Ora — Say it. See it translated. Live speech translation for macOS."/>
+  <img src="docs/posters/github-banner.jpg" width="880" alt="Ora — Live translation for Mac."/>
 </p>
 
 <p align="center">
   <strong>Live captions for meetings, videos, and conversations.</strong><br/>
-  Local by default, with optional RealRouter speech recognition and translation.
+  Read the original and the translation in one window. Works offline after the model download.
 </p>
 
 <p align="center">
@@ -18,6 +18,7 @@
 
 <p align="center">
   <a href="https://main.d1cdtuylr567og.amplifyapp.com/">Website</a> ·
+  <a href="https://apps.apple.com/app/id6834983543">Mac App Store</a> ·
   <a href="https://github.com/wuwangzhang1216/ora/releases/latest">Download for macOS</a>
 </p>
 
@@ -25,19 +26,17 @@
 
 ## What is Ora?
 
-Ora listens to your microphone and streams live translations of what you say into a floating caption window, using on-device MLX models for both speech recognition and translation. It's designed as a small, focused menu-bar app — click once, talk, read.
+Ora is a menu bar app for Apple silicon Macs. Follow a video in another language, keep up with both sides of a call, or turn a conversation in the room into live captions.
 
-- 🎙 **Native real-time**: on-device voice activity detection, speech recognition, and translation, all on the Metal GPU
-- 🔒 **Local by default**: offline recognition and translation after the one-time model download, no API keys or telemetry; optional RealRouter can send audio and recognized text upstream
-- ⚡️ **Live captions**: source text updates while you speak; revisable translation previews continue before sentence boundaries
-- 🪟 **Minimal UI**: menu bar icon + a single floating caption card, configurable-shortcut driven
-- 🌍 **Multilingual**: translate between Chinese, English, Japanese, Korean, French, German, Spanish, and more
-- 🎚 **Tunable**: preferences for target language, quality tier, global hotkey, VAD sensitivity, end-of-speech window
+- **Choose the audio.** Listen to the microphone, system audio, or both.
+- **Fit captions to the screen.** Adjust text sizes independently or switch to compact view for just the translation.
+- **Work offline.** Local speech recognition and translation run on your Mac after the models download. No account or API key is required.
+- **Choose when to share.** Optional RealRouter recognition sends audio to your provider. API translation sends recognized text.
 
 ## Screenshots
 
 <p align="center">
-  <img src="docs/posters/github-captions.jpg" width="880" alt="Ora v0.10.0 caption layouts. Bilingual shows recognized English above the Chinese translation. Compact uses a narrower window for the translation."/>
+  <img src="docs/posters/github-captions.jpg" width="880" alt="Ora caption layouts. Bilingual shows recognized English above the Chinese translation. Compact uses a narrower window for the translation."/>
 </p>
 
 <details>
